@@ -34,6 +34,7 @@
     python3
 
     # Kubernetes
+    talosctl
     kubectl
     freelens-bin
     kubernetes-helm
