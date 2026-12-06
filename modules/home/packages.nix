@@ -11,6 +11,7 @@
     yt-dlp
     dig
     sshfs
+    rclone
 
     # Internet (Browsers, Mail, Messaging, etc)
     mullvad-vpn
