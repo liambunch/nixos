@@ -50,5 +50,6 @@
     bottles
     kdePackages.ark
     heroic
+    prismlauncher
   ];
 }
