@@ -12,5 +12,6 @@
     ./polkit.nix
     ./gtk.nix
     ./default-apps.nix
+    ./ssh.nix
   ];
 }

@@ -5,7 +5,7 @@
     enable = true;
 
     signing = {
-      key = "~/.ssh/id_ed25519.pub";
+      key = "~/.ssh/id_mldsa44_ed25519.pub";
       signByDefault = true;
     };
 
