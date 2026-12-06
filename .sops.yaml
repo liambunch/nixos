@@ -1,0 +1,9 @@
+keys:
+  - &liam age1tgze3gdkl0cqudmhux4rc0yfhvgtdthcmen5kwamwvdxfvrwd5zqufgc8z
+  - &desktop age1fycf0qnhyqy74ep6u0j4yyu4j5mhy8lznpdpmz9g5jqkt8ec935sxnnckj
+creation_rules:
+  - path_regex: secrets/[^/]+\.yaml$
+    key_groups:
+      - age:
+          - *liam
+          - *desktop

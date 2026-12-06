@@ -1,15 +1,13 @@
-{ ... }:
+{ config, ... }:
 
 {
   networking.networkmanager.enable = true;
 
-  systemd.tmpfiles.rules = [
-    "z /secrets/wifi 0600 root root -"
-  ];
+  # Contains LN1_PSK=<password>
+  sops.secrets.wifi-env = { };
 
   networking.networkmanager.ensureProfiles = {
-    # Contains LN1_PSK=<password>
-    environmentFiles = [ "/secrets/wifi" ];
+    environmentFiles = [ config.sops.secrets.wifi-env.path ];
 
     profiles.LN1 = {
       connection = {

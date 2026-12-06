@@ -10,6 +10,7 @@
     ./bluetooth.nix
     ./services.nix
     ./flatpak.nix
+    ./sops.nix
     ./smb.nix
     ./tailscale.nix
     ./users.nix

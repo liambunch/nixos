@@ -1,4 +1,4 @@
-{ ... }:
+{ config, ... }:
 
 let
   cifsOptions = [
@@ -8,26 +8,32 @@ let
     "x-systemd.device-timeout=5s"
     "x-systemd.mount-timeout=5s"
 
-    "credentials=/secrets/smb"
+    "credentials=${config.sops.secrets.smb-credentials.path}"
 
     "uid=1000"
     "gid=100"
   ];
 in
 {
-  systemd.tmpfiles.rules = [
-    "d /secrets     0700 root root -"
-    "z /secrets/smb 0600 root root -"
-  ];
+  # Contains:
+  #   username=<user>
+  #   password=<password>
+  sops.secrets.smb-credentials = { };
 
   fileSystems."/mnt/unas/personal" = {
-    device = "//192.168.1.4/Personal-Drive";
+    device = "//10.64.0.4/Personal-Drive";
     fsType = "cifs";
     options = cifsOptions;
   };
 
   fileSystems."/mnt/unas/media" = {
-    device = "//192.168.1.4/Media";
+    device = "//10.64.0.4/Media";
+    fsType = "cifs";
+    options = cifsOptions;
+  };
+
+  fileSystems."/mnt/unas/tmp" = {
+    device = "//10.64.0.4/tmp";
     fsType = "cifs";
     options = cifsOptions;
   };
