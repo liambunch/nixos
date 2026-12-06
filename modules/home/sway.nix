@@ -20,7 +20,7 @@ in
       terminal = "foot";
       menu = "wofi --show drun -I";
 
-      output."*".bg = "/mnt/unas/personal/Wallpapers/1936701.jpg fill";
+      output."*".bg = "/mnt/unas/personal/Wallpapers/1734837983972179.png fill";
 
       bars = [ ];
 
