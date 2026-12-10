@@ -65,10 +65,30 @@
     files = [
       "/etc/machine-id"
     ];
-
-    users.liam.directories = [
-      "persistent"
-      # TO DO: add dotfiles here
-    ];
+    
+    users.liam = {
+      directories = [
+        "persistent"
+        ".local"
+        ".kube"
+        ".docker"
+        ".config"
+        ".claude"
+        ".nix-defexpr"
+        ".ssh"
+        ".talos"
+        ".steam"
+        ".vscode-oss"
+        ".var"
+      ];
+      files = [
+        ".nix-profile"
+        ".bash_history"
+        ".vscode-oss"
+        ".claude.json"
+        ".steampath"
+        ".steampid"
+      ];
+    };
   };
 }
