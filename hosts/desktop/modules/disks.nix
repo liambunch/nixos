@@ -22,7 +22,10 @@
           content = {
             type = "luks";
             name = "root";
-            settings.allowDiscards = true;
+            settings = {
+              allowDiscards = true;
+              crypttabExtraOpts = [ "tpm2-device=auto" ];
+            };
             content = {
               type = "btrfs";
               extraArgs = [ "-f" ];

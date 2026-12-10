@@ -17,6 +17,10 @@
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    lanzaboote = {
+      url = "github:nix-community/lanzaboote/v1.2.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -38,6 +42,7 @@
                 inputs.sops-nix.nixosModules.sops
                 inputs.impermanence.nixosModules.impermanence
                 inputs.disko.nixosModules.disko
+                inputs.lanzaboote.nixosModules.lanzaboote
               ];
             }
           );

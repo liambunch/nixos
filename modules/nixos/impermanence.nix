@@ -49,6 +49,7 @@
       "/var/lib/nixos"
       "/var/lib/systemd"
       "/var/lib/sops-nix"
+      "/var/lib/sbctl"
 
       "/etc/NetworkManager/system-connections"
       "/var/lib/NetworkManager"
