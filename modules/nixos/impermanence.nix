@@ -46,6 +46,7 @@
   environment.persistence."/persist" = {
     hideMounts = true;
     directories = [
+      "/etc/nixos"
       "/var/lib/nixos"
       "/var/lib/systemd"
       "/var/lib/sops-nix"
