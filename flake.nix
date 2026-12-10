@@ -13,6 +13,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     impermanence.url = "github:nix-community/impermanence";
+    disko = {
+      url = "github:nix-community/disko";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -33,6 +37,7 @@
                 inputs.nix-flatpak.nixosModules.nix-flatpak
                 inputs.sops-nix.nixosModules.sops
                 inputs.impermanence.nixosModules.impermanence
+                inputs.disko.nixosModules.disko
               ];
             }
           );
