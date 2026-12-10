@@ -12,9 +12,10 @@
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    impermanence.url = "github:nix-community/impermanence";
   };
 
-outputs =
+  outputs =
     { self, nixpkgs, ... }@inputs:
     {
       nixosConfigurations =
@@ -31,6 +32,7 @@ outputs =
                 inputs.home-manager.nixosModules.home-manager
                 inputs.nix-flatpak.nixosModules.nix-flatpak
                 inputs.sops-nix.nixosModules.sops
+                inputs.impermanence.nixosModules.impermanence
               ];
             }
           );
