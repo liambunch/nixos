@@ -1,0 +1,74 @@
+{ ... }:
+
+{
+  boot.initrd.supportedFilesystems = [ "btrfs" ];
+
+  boot.initrd.systemd.services.rollback = {
+    description = "Roll back btrfs @root and @home subvolumes";
+    wantedBy = [ "initrd.target" ];
+    requires = [ "dev-mapper-root.device" ];
+    after = [ "dev-mapper-root.device" "systemd-cryptsetup@root.service" ];
+    before = [ "sysroot.mount" ];
+    unitConfig.DefaultDependencies = "no";
+    serviceConfig.Type = "oneshot";
+    script = ''
+      mkdir -p /btrfs_tmp
+      mount -t btrfs -o subvol=/ /dev/mapper/root /btrfs_tmp
+
+      for sub in root home; do
+        if [ -e "/btrfs_tmp/@$sub" ]; then
+          mkdir -p "/btrfs_tmp/old_roots/$sub"
+          timestamp=$(date --date="@$(stat -c %Y "/btrfs_tmp/@$sub")" "+%Y-%m-%d_%H:%M:%S")
+          mv "/btrfs_tmp/@$sub" "/btrfs_tmp/old_roots/$sub/$timestamp"
+        fi
+        btrfs subvolume create "/btrfs_tmp/@$sub"
+      done
+
+      delete_subvolume_recursively() {
+        IFS=$'\n'
+        for i in $(btrfs subvolume list -o "$1" | cut -f 9- -d ' '); do
+          delete_subvolume_recursively "/btrfs_tmp/$i"
+        done
+        btrfs subvolume delete "$1"
+      }
+
+      for snap in /btrfs_tmp/old_roots/*/*; do
+        [ -e "$snap" ] || continue
+        if [ $(( $(date +%s) - $(stat -c %Y "$snap") )) -gt $(( 7 * 24 * 60 * 60 )) ]; then
+          delete_subvolume_recursively "$snap"
+        fi
+      done
+
+      umount /btrfs_tmp
+    '';
+  };
+
+  environment.persistence."/persist" = {
+    hideMounts = true;
+    directories = [
+      "/var/lib/nixos"
+      "/var/lib/systemd"
+      "/var/lib/sops-nix"
+
+      "/etc/NetworkManager/system-connections"
+      "/var/lib/NetworkManager"
+      "/var/lib/tailscale"
+      "/etc/mullvad-vpn"
+      "/var/cache/mullvad-vpn"
+      "/var/lib/bluetooth"
+
+      "/var/lib/docker"
+      "/var/lib/libvirt"
+
+      "/var/lib/flatpak"
+    ];
+    files = [
+      "/etc/machine-id"
+    ];
+
+    users.liam.directories = [
+      "persistent"
+      # TO DO: add dotfiles here
+    ];
+  };
+}
