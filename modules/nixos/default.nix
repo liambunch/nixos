@@ -16,6 +16,5 @@
     ./users.nix
     ./nix-ld.nix
     ./nix.nix
-    ./impermanence.nix
   ];
 }

@@ -8,5 +8,6 @@
     ./packages.nix
     ./users.nix
     ./virtualisation.nix
+    ./impermanence.nix
   ];
 }
