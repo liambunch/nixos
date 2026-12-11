@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./ai.nix
     ./disks.nix
     ./networking.nix
     ./packages.nix

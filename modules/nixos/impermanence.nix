@@ -63,6 +63,12 @@
       "/var/lib/libvirt"
 
       "/var/lib/flatpak"
+
+      {
+        directory = "/var/lib/private";
+        mode = "0700";
+      }
+      "/etc/lact"
     ];
     files = [
       "/etc/machine-id"
@@ -82,6 +88,8 @@
         ".steam"
         ".vscode-oss"
         ".var"
+        ".cache/huggingface"
+        ".aider"
       ];
       files = [
         ".nix-profile"
