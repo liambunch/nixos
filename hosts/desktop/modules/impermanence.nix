@@ -94,10 +94,8 @@
       files = [
         ".nix-profile"
         ".bash_history"
-        ".vscode-oss"
         ".claude.json"
         ".steampath"
-        ".steampid"
       ];
     };
   };
