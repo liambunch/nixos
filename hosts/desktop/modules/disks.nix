@@ -3,7 +3,7 @@
 {
   disko.devices.disk.main = {
     type = "disk";
-    device = "/dev/disk/by-id/PLACEHOLDER";
+    device = "/dev/disk/by-id/nvme-CT2000E100SSD8_2531EAED4303";
     content = {
       type = "gpt";
       partitions = {
