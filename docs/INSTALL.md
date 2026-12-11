@@ -30,8 +30,9 @@ Secrets are handled by sops-nix. The host age key lives at `/persist/var/lib/sop
 
 Store these elsewhere:
 
-- Host ssh key: `PLACEHOLDER - Issue #3`
+- Host ssh key: `/etc/ssh/ssh_host_mldsa44_ed25519_key` and `/etc/ssh/ssh_host_mldsa44_ed25519_key.pub`
 - Host age key: `/var/lib/sops-nix/key.txt`
+- Personal ssh key: just take the whole `~/.ssh` directory
 - Personal age key: `~/.config/sops/age/keys.txt`
 - Anything important in `/home/liam`
 
