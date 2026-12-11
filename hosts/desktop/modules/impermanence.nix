@@ -90,7 +90,6 @@
         ".steam"
         ".vscode-oss"
         ".var"
-        ".cache/huggingface"
         ".aider"
       ];
       files = [
