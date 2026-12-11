@@ -44,7 +44,7 @@ Store these elsewhere:
 
 ## Part 2. Boot the Live System
 
-Boot the latest NixOS unstable minimal ISO. Then run these commands:
+Boot the latest NixOS unstable ISO. Then run these commands:
 
 ```sh
 sudo -i
