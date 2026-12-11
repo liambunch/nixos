@@ -12,6 +12,7 @@
     ./flatpak.nix
     ./sops.nix
     ./smb.nix
+    ./ssh.nix
     ./tailscale.nix
     ./users.nix
     ./nix-ld.nix
