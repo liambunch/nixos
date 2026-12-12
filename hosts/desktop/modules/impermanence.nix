@@ -60,7 +60,6 @@
       "/var/lib/NetworkManager"
       "/var/lib/tailscale"
       "/etc/mullvad-vpn"
-      "/var/cache/mullvad-vpn"
       "/var/lib/bluetooth"
 
       "/var/lib/docker"
