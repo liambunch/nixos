@@ -137,6 +137,13 @@ sudo systemd-cryptenroll /dev/disk/by-partlabel/disk-main-luks --wipe-slot=tpm2
 sudo systemd-cryptenroll /dev/disk/by-partlabel/disk-main-luks --tpm2-device=auto --tpm2-pcrs=7
 ```
 
+## Part 8. Setting git to use SSH instead of HTTPS for this repo
+
+```sh
+cd /etc/nixos
+git remote set-url origin git@github.com:/liambunch/nixos.git
+```
+
 ---
 
 ## Day-to-day
