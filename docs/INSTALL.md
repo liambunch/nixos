@@ -74,6 +74,13 @@ Everything is now mounted under `/mnt`. To check: `findmnt -R /mnt`
 install -D -m 600 /path/to/backup/key.txt /mnt/persist/var/lib/sops-nix/key.txt
 ```
 
+**ssh host key (optional for now, can be installed later):**
+
+```sh
+install -D -m 600 /path/to/ssh_host_mldsa44_ed25519_key /mnt/persist/etc/ssh/ssh_host_mldsa44_ed25519_key
+install -D -m 644 /path/to/ssh_host_mldsa44_ed25519_key.pub /mnt/persist/etc/ssh/ssh_host_mldsa44_ed25519_key.pub
+```
+
 **Secure Boot keys:**
 
 ```sh
