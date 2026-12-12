@@ -83,23 +83,25 @@
     users.liam = {
       directories = [
         "persistent"
-        ".local"
-        ".kube"
-        ".docker"
-        ".config"
+        ".aider"
         ".claude"
+        ".config"
+        ".docker"
+        ".kube"
+        ".local"
+        ".mozilla"
         ".nix-defexpr"
         ".ssh"
-        ".talos"
         ".steam"
-        ".vscode-oss"
+        ".talos"
         ".var"
-        ".aider"
+        ".vscode-oss"
+        ".vscode-oss-shared"
       ];
       files = [
-        ".nix-profile"
         ".bash_history"
         ".claude.json"
+        ".nix-profile"
         ".steampath"
       ];
     };
