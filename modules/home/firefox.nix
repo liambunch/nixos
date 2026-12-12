@@ -69,6 +69,13 @@ in
         Locked = false;
       };
 
+      Preferences = {
+        "browser.settings-redesign.enabled" = {
+          Value = false;
+          Status = "locked";
+        };
+      };
+
       ExtensionSettings = {
         "uBlock0@raymondhill.net" = amo "ublock-origin" "navbar";
         "ponytab@rxliuli.com" = amo "ponytab" "menupanel";
