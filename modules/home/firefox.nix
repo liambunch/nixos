@@ -41,6 +41,7 @@ in
       DisableTelemetry = true;
       DisableFirefoxStudies = true;
       DisablePocket = true;
+      DisableFirefoxAccounts = true;
       DontCheckDefaultBrowser = true;
       NoDefaultBookmarks = true;
 
