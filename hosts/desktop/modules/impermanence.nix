@@ -43,6 +43,10 @@
     '';
   };
 
+  security.sudo.extraConfig = ''
+    Defaults lecture = never
+  '';
+
   environment.persistence."/persist" = {
     hideMounts = true;
     directories = [
