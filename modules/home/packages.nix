@@ -15,7 +15,6 @@
 
     # Internet (Browsers, Mail, Messaging, etc)
     mullvad-vpn
-    librewolf
     thunderbird
     vesktop
     nicotine-plus

@@ -1,7 +1,7 @@
 { ... }:
 
 let
-  browser = "librewolf.desktop";
+  browser = "firefox.desktop";
   fileManager = "thunar.desktop";
   editor = "codium.desktop";
   media = "mpv.desktop";
