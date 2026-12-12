@@ -13,5 +13,6 @@
     ./gtk.nix
     ./default-apps.nix
     ./ssh.nix
+    ./firefox.nix
   ];
 }
