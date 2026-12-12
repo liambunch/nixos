@@ -12,6 +12,7 @@ let
     "uBlock0@raymondhill.net" = "33103821-ca97-491b-a601-f528ca750dff";
     "{446900e4-71c2-419f-a6a7-df9c091e268b}" = "c93f1382-c5b4-44e2-b785-a8193c77f107"; # Bitwarden
     "firefox@tampermonkey.net" = "1b71c9c2-2c25-4426-bb30-dcecded4d9d1";
+    "myallychou@gmail.com" = "4537d4f4-afa1-4e30-9e4d-ff16dff60d2b"; # Unhook
     "${twilightTheme}" = "82cba958-4cb4-45e1-95aa-c3d2d50971a2";
   };
 
@@ -80,6 +81,7 @@ in
         "uBlock0@raymondhill.net" = amo "ublock-origin" "navbar";
         "ponytab@rxliuli.com" = amo "ponytab" "menupanel";
         "firefox@tampermonkey.net" = amo "tampermonkey" "menupanel";
+        "myallychou@gmail.com" = amo "youtube-recommended-videos" "menupanel"; # Unhook
         "{446900e4-71c2-419f-a6a7-df9c091e268b}" = amo "bitwarden-password-manager" "navbar";
         ${twilightTheme} = {
           install_url = "https://addons.mozilla.org/firefox/downloads/latest/mlp-fim-twilight-s-329655-1/latest.xpi";
