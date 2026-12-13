@@ -30,8 +30,7 @@ in
 
     loadModels = [
       "gemma4:12b-it-qat"
-      "gemma4:26b-a4b-it-qat"
-      "qwen3.6:35b-a3b"
+      "MobiusDevelopment/Gemma4-12B-Uncensored-A8F4-256K"
       "qwen3-embedding:0.6b"
     ];
 
