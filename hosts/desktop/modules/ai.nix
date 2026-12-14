@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 
 let
   ollamaPort = 11434;
@@ -30,7 +30,7 @@ in
 
     loadModels = [
       "gemma4:12b-it-qat"
-      "MobiusDevelopment/Gemma4-12B-Uncensored-A8F4-256K"
+      "eriktonon/gemma4-uncensored:12b"
       "qwen3-embedding:0.6b"
     ];
 
