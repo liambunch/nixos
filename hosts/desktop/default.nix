@@ -8,5 +8,6 @@
     ../../modules/nixos
   ];
 
+  #7
   system.stateVersion = "26.05";
 }
