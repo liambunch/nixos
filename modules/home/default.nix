@@ -14,5 +14,6 @@
     ./default-apps.nix
     ./ssh.nix
     ./firefox.nix
+    ./foot.nix
   ];
 }

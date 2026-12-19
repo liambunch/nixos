@@ -5,7 +5,6 @@
     enable = true;
     wrapperFeatures.gtk = true;
     extraPackages = with pkgs; [
-      foot
       wofi
       swaylock
       grim
