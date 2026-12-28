@@ -25,6 +25,7 @@
     mpv
     kdePackages.gwenview
     kdePackages.kdenlive
+    gimp
     obs-studio
 
     # Development
